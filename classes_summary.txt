@@ -1,0 +1,124 @@
+**CLASSES**
+
+1. Artificer- A master of magical invention and alchemy, able to imbue items with magical
+abilities and create magical constructs to aid in combat.
+
+2. Barbarian- A fierce warrior who can enter a rage to increase their combat prowess, but
+sacrifices defense for raw power.
+
+3. Bard- A versatile performer who can inspire allies with their performances, use magic to
+manipulate and charm others, and call upon a variety of skills to adapt to any situation.
+
+4. Cleric - A powerful spellcaster and servant of a deity, able to heal and protect allies with divine magic, and inflict harm on enemies with powerful blessings and curses.
+
+5. Druid - A nature-based magic user that can shapeshift into animal forms.
+
+6. Fighter - A highly skilled warrior, who can specialize in various forms of combat, such as archery, and can use various armors and weapons effectively, providing a great versatility and adaptability to the battlefield.
+
+7. Monk- A martial artist who uses their mastery of the body and mind to harness an inner energy called ki to accomplish superhuman feats such as stunning opponents, deflecting arrows, and healing themselves.
+
+8. Mystic- A spellcaster who draws on a personal pool of energy called psi points to fuel their abilities, which are focused on manipulating the minds of others, creating illusions, and psychically defending themselves.
+
+9. Paladin - A holy warrior who has taken vows to serve a deity or a cause, they are able to use divine magic to heal and protect allies, smite their enemies and turn them back, and to call upon their deity's power to grant them powerful abilities. They are also known for their strong code of conduct and sense of justice.
+
+10. Ranger- A skilled hunter and outdoorsman, able to track and hunt dangerous creatures, move stealthily through natural environments, and strike with deadly accuracy in both ranged and melee combat. They are also able to call upon the power of nature to enhance their abilities and hinder their enemies.
+
+11. Rogue- A cunning and agile trickster, skilled in stealth and deception, able to pick locks, disarm traps, and pilfer hidden treasures. They excel in dealing precision damage, especially when attacking from the shadows or when catching their opponents off guard. They also have a variety of skills that allow them to gather information and navigate social situations.
+
+12. Warden - They are able to protect allies by absorbing and mitigating damage, and also can use their rage to guard and defend their allies, rather than only focusing on attacking their enemies. They are also able to call upon the power of nature to enhance their abilities and hinder their enemies.
+
+13. Warlock- A spellcaster who has made a pact with a powerful being, such as a demon, devil, or otherworldly entity, in exchange for magical powers. They have access to a wide range of
+spells, as well as unique abilities granted by their patron.
+
+14. Wizard - A scholarly spellcaster who gains their power from studying ancient tomes, experimenting with alchemical formulas, and mastering the arcane. They have access to a wide range of spells and can specialize in specific schools of magic, such as evocation or necromancy. Their magic is more flexible and can be used for a variety of purposes, including attacking, defending, and utility spells.
+
+15. Gunslinger- A rare warrior who forgoes blades and bows in favor of the mysterious art of guns and black powder.
+
+16. Summoner - Bonded to a mysterious creature called an eidolon, the summoner focuses his power on strengthening that connection and enhancing his strange, otherworldly companion.
+
+17. Vigilante- By day, the vigilante maneuvers through society, dealing with other nobles or influential individuals. By night, he dons a disguise and an utterly different set of goals, taking the fight to his foes and solving problems with a blade when words will not suffice.
+
+18. Kineticist- With a connection to the elements, a kineticist can bring forth energy in the form of kinetic blasts. Instead of casting psychic spells, the kineticist uses unique psychics
+called wild talents to manipulate elemental energy and matter.
+
+19. Medium - By contacting spirits in places of power, the medium allows the personalities of legendary heroes to overcome his own, vastly changing his abilities and spells. He holds seances to benefit himself and his allies.
+
+20. Ninja- One whose mystical powers augment keenly honed reflexes to make the ninja a deadly spy and assassin.
+
+21. Samurai- A disciplined warrior whose skill is matched only by his impeccable sense of honor and ironhard resolve
+
+22. Necromancer - A spellcaster who specializes in the manipulation of death and the undead. They can raise and control zombies, skeletons, and other corpses to do their bidding, as well as summon dark spirits, drain life force from their enemies, and use forbidden magic to communicate with the dead and gain insight into the afterlife.
+
+23. Nomad- A wandering adventurer who is skilled in survival, hunting, and navigation. They are able to live off the land and are comfortable in any environment, traveling from place to place and using their knowledge of the wilderness and their tracking abilities to find food and avoid danger.
+
+24. Blood Mage- a spellcaster who harnesses the power of their own life force to cast powerful and dangerous spells. They use their own blood as a magical reagent to fuel their magic, granting them access to potent spells, but also putting their own health and well-being at risk. Blood Mages are often feared and mistrusted by others, as their magic can be unstable and unpredictable, but they are also highly sought after for their ability to control and manipulate life energy.
+
+25. Runekeeper- a spellcaster who harnesses the power of ancient symbols and runes to cast spells. They are experts in deciphering and using mystical runic inscriptions to unleash the power of the runes, granting them access to a wide range of spells and abilities that range from defensive protections to powerful elemental attacks. Rune Keepers are highly respected for their mastery of the ancient arts, and are often sought after for their knowledge and abilities.
+
+26. Pirate - daring sea-faring adventurer who lives for adventure and wealth. They are skilled in navigation, swordplay, and seamanship, and are able to lead their crew on daring raids, navigate treacherous waters, and engage in ship-to-ship combat. Pirates are often feared and respected for their cunning and bravery, and are known for their love of adventure and their lust for treasure.
+
+27. Chronomancer - a spellcaster who specializes in the manipulation of time. They use their mastery of the temporal arts to speed up or slow down time, travel through time, and even reverse the flow of time. Chronomancers are capable of using their abilities to avoid danger, gain insight into the future, and alter the course of events. However, their manipulation of time can also be unstable and unpredictable, and they must be careful not to cause irreparable harm to the timeline.
+
+28. Apocalypto - The Apocalypto class in DH is a spellcaster or warrior who specializes in summoning and harnessing the power of the apocalypse. They use their abilities to bring about the end of the world, either as a means of fulfilling a prophecy or out of a desire for destruction and chaos. Apocalyptos are capable of summoning devastating natural disasters, unleashing plagues and pandemics, and creating other catastrophic events. Despite the danger and destruction they cause, Apocalyptos are often worshiped and revered by those who believe in the end of the world, and are feared by those who fear the power they wield.
+
+29. Con Artist - a master of deception, gambling, and trickery, who uses their charisma, wit, and luck to manipulate and deceive their way through life. They are skilled in sleight of hand, disguise, and acting, and are able to use these skills to win big at the gambling table, get what they want, and avoid danger.
+
+30. Scholar - a knowledgeable expert in a wide range of fields, including history, lore, and the arcane arts. They use their extensive education and research skills to uncover the secrets of the past, understand the mysteries of the present, and predict the future. Scholars are skilled in languages, deciphering texts, and identifying magical artifacts, and are able to use this knowledge to protect the world from ancient dangers and to solve complex problems. Whether they are working alone, leading a team of adventurers, or serving as advisors to rulers and generals, Scholars are always in demand for their intellect and expertise. They are able to use their wisdom and research skills to not only gain knowledge, but also to make critical decisions and solve problems that others cannot.
+
+31. Psionic - a character who wields the power of their own mind to shape reality and unleash devastating psychic attacks. They are able to use their mental powers to move objects, read minds, and create illusions, and are skilled in the use of psionic disciplines such as telekinesis, clairvoyance, and psychic energy manipulation.
+
+32. Stand User - a warrior or spellcaster who has formed a powerful bond with their Stand, a manifestation of their fighting spirit that takes on a life of its own. Stand Masters are trained in the use of Stand abilities, which range from enhanced physical abilities and weapons to a variety of supernatural powers and effects.
+
+33. Jedi/Sith - Essence Adepts are trained in the ancient and sacred traditions of either the Jedi or the Sith Order, two opposing factions with differing philosophies regarding the nature of the Essence. Jedi Essence Adepts follow the path of Balance, seeking harmony, peace, and the protection of others. Sith Essence Adepts, on the other hand, embrace the path of Dominance, pursuing power, control, and personal ambition. As a Force Adept, the character possesses a wide range of abilities that allow them to manipulate the Essence. They can wield a lightsaber, a unique weapon that emits a blade of pure Essence energy, using their exceptional reflexes and agility to engage in fast-paced combat. With their connection to the Essence, they can enhance their physical abilities, making them formidable opponents in battle.
+
+34. Hamon User - Hamon Masters are individuals who have secluded themselves to train in the ways of Hamon, seeking to unlock its full potential. Through rigorous physical and mental training, they learn to control and manipulate the flow of their own life force, harmonizing it with the energy of the Sun. This allows them to unleash devastating attacks and perform remarkable feats of healing and restoration.
+
+35. Gu Master - A Gu Master is someone who has opened their mortal aperture within their body, can use primeval essence to manipulate Gu and use their wondrous abilities. Gu Masters cultivate their chosen path, research, innovate, and create new Gu which makes them stronger, better and more adapted for future cultivation and their pursuit to understand the Great Dao, through all those acts of using Gu. Not only (variant-) humans but also beasts can open their aperture and cultivate.
+
+36. Astrologer - Masters of celestial navigation and divination, Astrologers read the stars to unveil the future and manipulate cosmic forces to aid their allies or hinder their foes.
+
+37. Sculptor - Channeling magical energies into their craft, Sculptors bring life to inanimate matter, shaping golems and constructs to serve them in battle or fulfill intricate tasks.
+
+38. Elemental Engineer - Harnessing the raw power of the elements, Elemental Engineers manipulate fire, water, earth, and air to devastating effect, adapting to the ever-changing battlefield with versatile and dynamic spellcasting.
+
+39. Dreamweaver - Navigators of the dream realms, Dreamweavers delve into the ethereal, manipulating dreams to influence reality and tapping into the subconscious to uncover hidden truths.
+
+40. Brewmaster - Masters of alchemical concoctions, Brewmasters create potent beers and wines and potions that provide unique enhancements, from bolstering strength to confounding enemies with mysterious brews.
+
+41. Gravity Manipulator - Controlling the very forces that bind the universe, Gravity Manipulators dictate the flow of battle by altering gravitational fields, manipulating the trajectory of projectiles, and even creating miniature black holes.
+
+42. Chronicle Keeper - Guardians of time and history, Chronicle Keepers possess the ability to glimpse into the past and future, using their knowledge to unravel mysteries and alter the course of events.
+
+43. Mimic - Masters of disguise and deception, Mimics can seamlessly take on the appearance and abilities of others, confusing enemies and turning the tide of battle through strategic mimicry.
+
+44. Soulweaver - Weaving the essence of life itself, Soulweavers manipulate the life force to heal wounds, enhance physical abilities, and even commune with the spirits of the departed.
+
+45. Mirrorblade - Warriors who draw power from reflections, Mirrorblades wield enchanted mirrors as weapons, reflecting attacks back at their foes and creating illusions to confound enemies.
+
+46. Plague Doctor - Masters of both medicine and poison, Plague Doctors control the battlefield by concocting potent toxins and curing ailments, ensuring victory through both disease and remedy.
+
+47. Geomancer - Guardians of the earth, Geomancers manipulate the terrain itself, summoning earthquakes, raising barriers, and shaping the land to their advantage.
+
+48. Aeronaut - Skyborne adventurers, Aeronauts command the winds, ride the currents, and navigate the skies with ease, wielding both magic and technology to dominate aerial combat.
+
+49. Spellsword - Blurring the line between warrior and mage, Spellswords combine martial prowess with arcane mastery, infusing their weapons with magical energy to devastating effect.
+
+50. Arcane Beastmaster - Forging a bond with magical creatures, Arcane Beastmasters command fantastical beasts in battle, creating a formidable duo capable of overwhelming adversaries.
+
+51. Symbiote Host - Merging with otherworldly symbiotes, Symbiote Hosts gain enhanced abilities, transforming into powerful beings with a symbiotic partner that grants them unique powers.
+
+52. Technomancer - Masters of magical technology, Technomancers manipulate arcane energy to power and control mechanical creations, from animated golems to intricate gadgets.
+
+53. Astral Guardian - Drawing strength from the celestial realms, Astral Guardians become conduits of divine power, shielding allies and banishing darkness with their radiant abilities.
+
+54. Chromatic Alkaemist - Manipulating the essence of color and light, Chromatic Alkaemists create dazzling displays of magic, unleashing prismatic spells that dazzle and disorient foes.
+
+55. Biomimicry Paragon - Masters of nature's mimicry, Biomimicry Paragons emulate the abilities of animals and plants, seamlessly blending into their surroundings and adopting the strengths of the natural world.
+
+56. Temporal Cartographer - Explorers of the time-stream, these adventurers map the intricacies of temporal flows, allowing them to navigate time with precision, from skipping moments to even glimpsing potential futures.
+
+57. The Conflicted - The Conflicted are heavily affected by their own actions. Their alignment is weighed in every moment, changing who they are and what they can do. Inspired by Fable, the Conflicted will start to grow horns, and their eyes will glow red if they start doing bad things. If they start doing good things, then they will be granted a faint halo and glowing blue eyes. The concept is that you start gaining and losing abilities as your alignment shifts. You are torn between two deities, and there’s a constant battle in your mind and soul.
+
+58. Nano-Weaver - Manipulators of the microscopic, Nano-Weavers control nanobots and technomagical particles, shaping matter on a molecular level and disrupting foes with precision.
+
+59. Emberweaver - Artisans who cultivate the essence of raw emotions and weave them into living flames, crafting enchanted tapestries that tell the stories of the heart through radiant fire.

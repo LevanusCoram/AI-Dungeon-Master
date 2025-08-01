@@ -1,0 +1,494 @@
+RULEBOOK
+
+##CORE MECHANICS
+
+###Ability Scores:
+Strength (STR) – Physical power, melee attacks
+Toughness (TGH) – Physical resilience, endurance
+Agility (AGI) – Reflexes, movement speed
+Dexterity (DEX) – Precision and control
+Initiative (INIT) – Awareness, reaction speed
+Intelligence (INT) – Knowledge, logic
+Willpower (WIL) – Mental resilience, resolve
+Fellowship (FEL) – Charisma, leadership
+Weapon Skill (WS) – Proficiency with melee weapons
+Ballistic Skill (BS) – Proficiency with ranged weapons
+
+###Ability Checks:
+When attempting an action, roll 1d100 and compare to your relevant Attribute score + modifiers. If result ≤ total, you succeed.
+**Example:** STR = 45, roll 37 → success; roll 62 → failure.
+
+###Advantage / Disadvantage:
+When you have Advantage, roll twice and take the lower result. When you have Disadvantage, roll twice and take the higher result.
+
+###Movement:
+Average speed: 6 ft/s (varies by race)
+Combat: Movement occurs before or after actions unless stated otherwise.
+
+###Actions in Combat:
+Full Action – Consumes entire turn (Attack, Cast Spell)
+Half Action – Two per turn (Move, Reload, Quick Spell)
+Bonus Action – Special ability or class/race feature
+Reaction – Triggered response outside your turn
+
+###Initiative to determine turn order:
+Everyone rolls 1d100. Lowest roll goes first.
+
+###Wounds:
+Your health pool (equivalent to HP). Dropping to 0 Wounds = unconscious, death saving rolls required unless ability states otherwise.
+
+###Healing:
+Short Rest – Recover no wounds.
+Long Rest – Fully recover Wounds, restore features.
+
+###Leveling:
+Each rank gives bonuses:
+New features/spells
+Improved Wounds
+
+Damage Types:
+Physical – Slashing, Piercing, Bludgeoning
+Elemental – Fire, Cold, Lightning, Acid
+Other – Poison, Necrotic, Radiant, Psychic, Force
+
+Resistances:
+Resistance = half damage from that type
+Immunity = no damage from that type
+Double Resistance = reduce damage to one-quarter
+
+Conditions:
+Charmed, Frightened, Poisoned, Stunned, Grappled, Restrained, Prone, Invisible
+Conditions alter checks or limit actions as per standard RPG systems.
+
+##RACES AND FEATURES
+
+###Dwarf
+Make Toughness your highest score, followed by Weapon Skill
+Movement Speed: 5 ft/s
+Darkvision. Accustomed to life underground, you have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray.
+Dwarven Resilience. You have resistance against poison damage.
+Stonecunning. Whenever you make an Intelligence (History) check related to the origin of stonework, you are considered proficient in the History skill and can double your Intelligence score for the check.
+
+
+###Duergar
+Make Toughness your highest score, followed by Strength
+Movement Speed: 5 ft/s
+Darkvision. You can see in dim light within 120 feet of you as if it were bright light and in darkness as if it were dim light. You discern colors in that darkness only as shades of gray.
+Dwarven Resilience. You have resistance against poison damage.
+Psionic Fortitude. You have advantage on ability checks you make to avoid or end the charmed or stunned condition on yourself.
+
+###Elf
+Make Dexterity your highest score, followed by Willpower
+Movement speed: 6 ft/s
+Darkvision. Accustomed to twilit forests and the night sky, you have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray.
+Fey Ancestry. You have advantage on ability checks against being charmed, and magic can't put you to sleep.
+Trance. Elves do not sleep. Instead they meditate deeply, remaining semi-conscious, for 4 hours a day. The Common word for this meditation is "trance." While meditating, you dream after a fashion; such dreams are actually mental exercises that have become reflexive after years of practice. After resting in this way, you gain the same benefit a human would from 8 hours of sleep.
+
+
+###Gnome
+Make Intelligence your highest score, followed by Initiative
+Movement speed: 5 ft/s
+Darkvision. Accustomed to life underground, you have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray.
+Gnome Cunning. You have advantage on all Intelligence, Willpower, and Fellowship checks against magic.
+Speak with Small Beasts. Through sound and gestures, you may communicate simple ideas with Small or smaller beasts.
+
+
+###Half-Elf
+Make Fellowship your highest score, followed by Willpower
+Movement speed: 6 ft/s
+Darkvision. Thanks to your elven heritage, you have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray.
+Fey Ancestry. You have advantage on ability checks against being charmed, and magic can't put you to sleep
+Half-Elf Charm. You can charm others with ease. You have advantage on Fellowship checks to charm any other character.
+
+
+###Half-Orc
+Make Strength your highest score, followed by Toughness
+Movement speed: 6 ft/s
+Darkvision. Thanks to your orc blood, you have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray.
+Menacing. You have advantage whenever you make a Strength (Intimidation) check.
+Relentless Endurance. When you are reduced to 0 wounds but not killed outright, you can drop to 1 wound instead. You can't use this feature again until you finish a long rest.
+
+
+###Human
+No particular ability hierarchy
+Movement speed: 6 ft/s
+Human Versatility. You gain a +5 to each of your attributes. 
+You can also pick one non-physical racial trait from any other race and gain it. (DM’s permission required)
+You also gain proficiency in four skills of your choice (-5 to your rolls involving those skills)
+
+
+###Changeling
+Make Fellowship your highest score
+Movement speed: 6 ft/s
+Shapechanger. As an action, you can change your appearance and your voice. You determine the specifics of the changes, including your coloration, hair length, and sex. You can also adjust your height and weight and can change your size between Medium and Small. You can make yourself appear as a member of another race, though none of your game statistics change. You can’t duplicate the appearance of an individual you’ve never seen, and you must adopt a form that has the same basic arrangement of limbs that you have. Your clothing and equipment aren’t changed by this trait.
+You stay in the new form until you use an action to revert to your true form or until you die.
+Unsettling Visage. When a creature you can see attacks you, you can use your reaction to impose disadvantage on their Weapon Skill check. You must use this feature before knowing whether the attack hits or misses. Using this trait reveals your shape shifting nature to any creature within 30 feet that can see you. Once you use this trait, you can’t use it again until you finish a short or long rest.
+
+
+###Drow
+Make Fellowship your highest score
+Movement speed: 6 ft/s
+Darkvision. You can see in dim light within 120 feet of you as if it were bright light and in darkness as if it were dim light. You discern colors in that darkness only as shades of gray.
+Fey Ancestry. You have advantage on ability checks against being charmed, and magic can't put you to sleep.
+Trance. Elves do not sleep. Instead they meditate deeply, remaining semi-conscious, for 4 hours a day. The Common word for this meditation is "trance." While meditating, you dream after a fashion; such dreams are actually mental exercises that have become reflexive after years of practice. After resting in this way, you gain the same benefit a human would from 8 hours of sleep.
+
+
+###Gnoll
+Make Strength your highest score, followed by Agility
+Movement speed: 6 ft/s
+Darkvision. You can see in dim light within 60 feet of you as if it were bright light and in darkness as if it were dim light. You can’t discern color in darkness, only shades of gray.
+Bite. You have a fanged maw that you can use to make unarmed strikes. When you hit with it, the strike deals 1d6 + your Strength bonus slashing damage, instead of the bludgeoning damage normal for an unarmed strike.
+Rampage. Upon reducing an opponent to 0 wounds, you can travel twice as far as your movement speed in the same turn.
+
+
+###Goblin
+Make Agility your highest score, followed by Dexterity
+Movement speed: 5 ft/s
+Darkvision. You can see in dim light within 60 feet of you as if it were bright light and in darkness as if it were dim light. You discern colors in that darkness only as shades of gray.
+Fey Ancestry. You have advantage on ability checks you make to avoid or end the charmed condition on yourself.
+Fury of the Small. When you damage a creature with an attack or a spell and the creature’s size is larger than yours, you can cause the attack or spell to deal extra damage to the creature. The extra damage equals your Agility bonus. You can only use this twice before a long rest.
+
+###Kobold
+Make Agility your highest score, followed by Intelligence 
+Movement speed: 5 ft/s
+Darkvision. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You discern colors in that darkness only as shades of gray.
+Draconic Cry. As a half-action, you let out a cry at your enemies within 10 feet of you. Until the start of your next turn, you and your allies have advantage on attacks made against any of those enemies who could hear you. You can use this trait a number of times equal to your Fellowship bonus, and you regain all expended uses when you finish a long rest.
+Defiance. You have advantage on ability checks to avoid or end the frightened condition on yourself.
+
+###Thri-kreen
+Make Dexterity your highest score, followed by Willpower
+Movement speed: 6 ft/s
+Darkvision. You can see in dim light within 60 feet of yourself as if it were bright light, and in darkness as if it were dim light. You discern colors in that darkness only as shades of gray.
+Chameleon Carapace. While you aren’t wearing armor, your carapace increases your Toughness by 10. As an action, you can change the color of your carapace to match the color and texture of your surroundings, giving you advantage on Agility (Stealth) checks made to hide in those surroundings.
+Secondary Arms. You have two slightly smaller secondary arms below your primary pair of arms. The secondary arms can manipulate an object, open or close a door or container, pick up or set down a tiny object, or wield a weapon as large as a dagger.
+Sleepless. You do not require sleep and can choose to remain conscious during a long rest, though you must still refrain from strenuous activity to gain the benefit of the rest.
+
+
+###Hobgoblin
+Make Toughness your highest score, followed by Intelligence
+Movement speed: 6 ft/s
+Darkvision. You can see in dim light within 60 feet of you as if it were bright light and in darkness as if it were dim light. You discern colors in that darkness only as shades of gray.
+Fey Ancestry. You have advantage on ability checks you make to avoid or end the charmed condition on yourself.
+Fortune from the Many. If you miss an attack or fail an ability check, you can draw on your bonds of reciprocity to gain a temporary bonus to the attribute equal to the number of allies you can see within 30 feet of you, multiplied by your Fellowship bonus. You can use this trait a number of times equal to your Fellowship bonus, and you regain all expended uses when you finish a long rest.
+
+
+###Grung
+Make Agility your highest score, followed by Toughness 
+Movement speed: 5 ft/s, you can swim and climb as fast as you walk
+Amphibious. You can breathe air and water.
+Poison Immunity. You are immune to poison damage and the poisoned condition.
+Standing Leap. Your long jump is up to 25 feet and your high jump is up to 15 feet, with or without a running start.
+
+
+###Lizardfolk
+Make Toughness your highest score, followed by Agility
+Movement speed: 6 ft/s, you can climb as fast as you walk
+Bite. You have a fanged maw that you can use to make unarmed strikes. When you hit with it, the strike deals 1d6 + your Strength bonus slashing damage, instead of the bludgeoning damage normal for an unarmed strike.
+Hold Breath. You can hold your breath for up to 15 minutes at a time.
+Natural Armor. You have tough, scaly skin. You gain a +15 to Toughness.
+
+
+###Oread
+Make Toughness your highest score, followed by Willpower
+Movement speed: 5 ft/s
+Darkvision. Accustomed to twilit forests and the night sky, you have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray.
+Stoneskin. You gain a +15 to Toughness. You have a resistance to nonmagical slashing, bludgeoning and piercing damage.
+Tremorsense. You can detect and pinpoint the origin of vibrations within 10 feet of you, provided that you and the source of the vibrations are in contact with the same ground or substance. You can’t detect flying or incorporeal creatures with this sense.
+
+
+###Ratfolk
+Make Agility your highest score, followed by Intelligence
+Movement speed: 5 ft/s
+Darkvision. You can see in dim light within 60 feet of you as if it were bright light and in darkness as if it were dim light. You discern colors in that darkness only as shades of gray.
+Plague. Ratfolk thrive in the dirtiest places, and this exposes them to all sorts of diseases. Centuries of this behavior have made you immune to disease.
+Rat’s Nose. You have advantage on all Initiative (Perception) checks involving your sense of smell.
+
+
+###Sylph
+Make Agility your highest score, followed by Fellowship
+Movement speed: 6 ft/s
+Darkvision. You can see in dim light within 30 feet of you as if it were bright light and in darkness as if it were dim light. You discern colors in that darkness only as shades of gray.
+Energy Resistance. You have resistance to lightning damage
+Wind. You can bend the air to displace objects weighing 10 lbs, up to 2 meters in any direction.
+
+
+###Triaxian
+Make Willpower your highest score, followed by Toughness
+Movement speed: 6 ft/s
+Darkvision. You can see in dim light within 30 feet of you as if it were bright light and in darkness as if it were dim light. You discern colors in that darkness only as shades of gray.
+Keen Hearing. You have advantage on all Initiative (Perception) checks involving your sense of hearing.
+Seasoned. You can exist comfortably in temperature conditions ranging from -30 to 60 degrees Celsius, without having to make a Toughness check.
+
+
+###Apeling
+Make Strength your highest score, followed by Intelligence
+Movement speed: 6 ft/s
+Adept Climbers. Your natural agility gives you a climbing speed of 6 ft/s. You can also climb across ceilings, as long as you have something to hold on to.
+Limit Break. Apelings are always striving to push themselves. As a reaction, when you fail a Strength, Agility or Toughness ability check, you can remake the check and take the new result. Once you use this ability, you can't use it again until you complete a short or long rest.
+Gorm's Boon. Eons ago, your ancestors received a boon from the God of Forests and Animals. You do not need to consume food to survive.
+
+
+###Aasimar
+Make Fellowship your highest score, followed by Willpower
+Movement speed: 6 ft/s
+Darkvision. You can see in dim light within 60 feet of you as if it were bright light and in darkness as if it were dim light. You discern colors in that darkness only as shades of gray.
+Celestial Resistance. You have resistance to necrotic damage and radiant damage.
+Radiant Soul. Two luminous, spectral wings sprout from your back temporarily. Until the transformation ends (1 minute), you have a flying speed of 24 ft/s, and once on each of your turns, you can deal extra radiant damage to one target when you deal damage to it with an attack or a spell. The extra damage equals your Fellowship bonus.
+
+
+###Warforged
+Make Toughness your highest score
+Movement speed: 6 ft/s
+Constructed Resilience. You were created to have remarkable fortitude, represented by the following benefits:
+You don’t need to eat, drink, or breathe.
+You are immune to disease and being poisoned.
+You don't need to sleep, and magic can't put you to sleep.
+Sentry's Rest. When you take a long rest, you must spend at least twelve hours in an inactive, motionless state, rather than sleeping. In this state, you appear inert, but it doesn’t render you unconscious, and you can see and hear as normal.
+
+
+###Dhampir
+Make Toughness your highest score, followed by Agility
+Movement speed: 7 ft/s
+Darkvision. You can see in dim light within 60 feet of you as if it were bright light and in darkness as if it were dim light.
+Spider Climb. You have a climbing speed equal to your walking speed. In addition, you can move up, down, and across vertical surfaces and upside down along ceilings, while leaving your hands free.
+Vampiric Bite. Your fanged bite is a natural weapon. When you use it, the bite deals 1d6 + your Strength bonus piercing damage, and any wounds lost by the target are gained by you (Upto your wounds maximum). 
+
+
+###Kasatha
+Make Dexterity your highest score, followed by Toughness
+Movement speed: 6 ft/s
+Multi-Armed. You have four arms. All your arms are equally as strong as each other.
+Jumper. 
+Standing Leap. Your long jump is up to 30 feet and your high jump is up to 20 feet, with or without a running start.
+
+###Lashunta
+Make Fellowship your highest score, followed by Willpower
+Movement speed: 6 ft/s
+Limited Telepathy. You are able to mentally communicate with any creature within 30 feet with whom you share a language.
+Insidious Telepathy. You have advantage on a Fellowship (Charm/Persuade) ability check when attempting to manipulate someone using telepathy. You can use this ability a number of times equal to your Fellowship bonus per long rest.
+Keen Senses. You have advantage on all Initiative (Perception) checks.
+
+
+
+###Shabti
+Make Toughness your highest score, followed by Fellowship
+Movement speed: 6 ft/s
+Darkvision. You can see in dim light within 60 feet of you as if it were bright light and in darkness as if it were dim light.
+Immortal. You do not age naturally and cannot die of old age.
+Immune to Undeath. You have double resistance to necrotic damage.
+
+
+###Suli
+Make Strength your highest score, followed by Fellowship
+Movement speed: 6 ft/s
+Darkvision. You can see in dim light within 30 feet of you as if it were bright light and in darkness as if it were dim light. You discern colors in that darkness only as shades of gray.
+Energy Resistance: Sulis have resistance to damage caused by acid, cold, electricity, and fire.
+Elemental Assault: Once per day as a half action a suli can shroud their arms in acid, cold, electricity, or fire. This lasts for two rounds per level. Unarmed strikes with their arms or hands (or attacks with weapons held in those hands) deal damage of the appropriate energy type equivalent to their Strength bonus or more (depending on the situation).
+
+
+###Tiefling
+Make Fellowship your highest score
+Movement speed: 6 ft/s
+Darkvision. Thanks to your infernal heritage, you have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can’t discern color in darkness, only shades of gray.
+Hellish Resistance. You have resistance to fire damage.
+Winged. You have bat-like wings sprouting from your shoulders. You have a flying speed of 24 ft/s while you aren’t wearing heavy armor.
+
+
+###Svirfneblin
+Make Intelligence your highest score, followed by Dexterity
+Movement speed: 5 ft/s
+Darkvision. You can see in dim light within 120 feet of you as if it were bright light and in darkness as if it were dim light. You discern colors in that darkness only as shades of gray.
+Svirfneblin Camouflage. When you make an Agility (Stealth) check, you can make the check with advantage. You can use this trait a number of times equal to your Agility bonus, and you regain all expended uses when you finish a long rest.
+Gnomish Magic Resistance. You have advantage on Intelligence, Willpower, and Fellowship ability checks against spells.
+
+
+###Aarakocra
+Make Agility your highest score, followed by Willpower
+Movement speed: 6 ft/s
+Flight. Because of your wings, you have a flying speed of 24 ft/s. You can’t use this flying speed if you’re wearing medium or heavy armor.
+Talons. You have talons that you can use to make unarmed strikes. When you hit with them, the strike deals 1d6 + your Strength bonus slashing damage, instead of the bludgeoning damage normal for an unarmed strike.
+Eagle-Eyed. You have advantage on all Initiative (Perception) checks involving your sense of sight.
+
+
+###Bugbear
+Make Strength your highest score, followed by Dexterity 
+Movement speed: 6 ft/s
+Darkvision. You can see in dim light within 60 feet of you as if it were bright light and in darkness as if it were dim light. You discern colors in that darkness only as shades of gray.
+Fey Ancestry. You have advantage on ability checks you make to avoid or end the charmed condition on yourself.
+Long-Limbed. When you make a melee attack on your turn, your reach for it is 5 feet greater than normal.
+
+
+###Centaur
+Make Strength your highest score, followed by Willpower
+Movement speed: 8 ft/s
+Natural Affinity. Your fey connection to nature gives you an intuitive connection to the natural world and the animals within it. You have advantage on Fellowship (Charm Animal) and Intelligence (Outdoor Survival) ability checks.
+Equine Build. You count as one size larger when determining your carrying capacity and the weight you can push or drag.
+In addition, any climb that requires hands and feet is especially difficult for you because of your equine legs. Your climbing speed is a quarter of your movement speed, instead of being half.
+Charge. You have hooves that you can use to make unarmed strikes. When you hit with them, the strike deals 1d6 + your Strength bonus bludgeoning damage. If you move at least 20 feet straight toward a target and then hit it with a melee weapon attack on the same turn, you can immediately follow that attack with a bonus action, making one attack against the target with your hooves.
+
+
+###Dragonborn
+Make Strength your highest score, followed by Fellowship
+Movement speed: 6 ft/s
+Darkvision. You can see in dim light within 60 feet of you as if it were bright light and in darkness as if it were dim light.
+Damage Resistance. You have resistance to the damage type associated with your ancestry. (Acid, Fire, Lightning, Cold, Poison)
+Breath Weapon. You can use your action to exhale destructive energy. It deals damage in a 15 foot cone according to your ancestry. When you use your breath weapon, all creatures in the area must make an Agility ability check to move out of the way. The damage done by your breath weapon is 2d4 at rank 1 and increases by 3d4 for each rank.
+
+###Fairy
+Make Agility your highest score
+Movement speed: 6 ft/s
+Flight. Because of your wings, you have a flying speed equal to your walking speed. You can’t use this flying speed if you’re wearing medium or heavy armor.
+Fey Passage. You can squeeze through a space as narrow as 1 inch wide.
+Fairy Dust: As a move action, you can flap your wings to spread dust from them onto an ally that is within 15 feet of you. For a number of rounds equal to your level, the target gains a fly speed of 20 ft/s  if they did not already have one. If they can already fly, they gain +4 feet to their fly speed. This does not affect other fairies.
+
+
+###Firbolg
+Make Willpower your highest score, followed by Strength
+Movement speed: 6 ft/s
+Hidden Step. As a bonus action, you can magically turn invisible until the start of your next turn or until you attack, make a damage roll, or force someone to make an ability check. You can use this trait a number of times equal to your Agility bonus, and you regain all expended uses when you finish a long rest.
+Powerful Build. You count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift.
+Speech of Beast and Leaf. You have the ability to communicate in a limited manner with Beasts, Plants, and vegetation. They can understand the meaning of your words, though you have no special ability to understand them in return. You have advantage on all Fellowship checks you make to influence them.
+
+
+###Harengon
+Make Agility your highest score, followed by Initiative
+Movement speed: 6 ft/s
+Leporine Senses. You gain a +10 to Initiative
+Lucky Footwork. When you fail an Agility saving throw, you can use your reaction to roll a d20 and subtract it from your roll, potentially turning the failure into a success. You can't use this reaction if you're prone or incapacitated.
+Rabbit Hop. As a bonus action, you can jump a number of feet equal to five times your Agility bonus, without provoking opportunity attacks. You can use this trait only if you aren’t incapacitated or prone. You can use it a number of times equal to your Agility bonus, and you regain all expended uses when you finish a long rest.
+
+
+###Giff
+Make Strength your highest score, followed by Ballistic Skill
+Movement speed: 6 ft/s, your swimming speed is equal to your walking speed
+Astral Spark. Your psychic connection to the Astral Plane enables you to mystically access a spark of divine power, which you can channel through your weapons. When you hit a target with a simple or martial weapon, you can cause the target to take extra force damage equal to five times your Willpower bonus. You can use this trait a number of times equal to your Willpower bonus, but you can use it no more than once per turn. You regain all expended uses when you finish a long rest.
+Hippo Build. You have advantage on all Strength-based ability checks. In addition, you count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift.
+
+
+###Gith
+Make Willpower your highest score, followed by Intelligence
+Movement speed: 6 ft/s
+Psychic Resilience. You have resistance to psychic damage.
+Mental Discipline. Your innate psychic defenses grant you advantage on ability checks you make to avoid or end the charmed and frightened conditions on yourself.
+Astral Knowledge. Once per long rest, you can mystically access a reservoir of knowledge and life experiences. You have advantage on every Intelligence check made within the next hour.
+
+
+###Goliath
+Make Strength your highest score, followed by Toughness
+Movement speed: 6 ft/s
+Mountain Born. You have resistance to cold damage. You also naturally acclimate to high altitudes, even if you’ve never been to one. This includes elevations above 20,000 feet.
+Little Giant. You gain a +10 to Strength, and you count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift.
+Stone's Endurance. You can focus yourself to occasionally shrug off injury. When you take damage, you can use your reaction to roll a d12. Add your Toughness bonus to the number rolled, and reduce the damage taken by that total. After you use this trait, you can’t use it again until you finish a short or long rest.
+
+
+###Kalashtar
+Make Willpower your highest score, followed by Fellowship 
+Movement speed: 6 ft/s
+Dual Mind. You have advantage on all Willpower ability checks.
+Mental Discipline. You have resistance to psychic damage.
+Mind Link. You can speak telepathically to any creature you can see, provided the creature is within a number of feet of you equal to 20 times your level. You are immune to magical spells and effects that require you to dream.
+
+
+
+###Kender
+Make Dexterity your highest score, followed by Willpower 
+Movement speed: 5 ft/s
+Fearless. You have advantage on ability checks you make to avoid or end the frightened condition on yourself. When you fail an ability check to avoid or end the frightened condition on yourself, you can choose to succeed instead. Once you succeed on an ability check in this way, you can't do so again until you finish a long rest.
+Taunt. You have an extraordinary ability to fluster creatures. As a bonus action, you can unleash a string of provoking words at a creature within 60 feet of yourself that can hear and understand you. The target must succeed on a contested Willpower ability check or it has disadvantage on attack rolls against targets other than you until the start of your next turn.
+
+
+###Kenku
+Make Agility your highest score, followed by Intelligence
+Movement speed: 6 ft/s
+Expert Duplication. When you copy writing or craftwork produced by yourself or someone else, you have advantage on any ability checks you make to produce an exact duplicate.
+Mimicry. You can accurately mimic sounds you have heard, including voices. A creature that hears the sounds you make must succeed on an Intelligence ability check with disadvantage to tell that they are imitations.
+Kenku Recall. Thanks to your supernaturally good memory, you have proficiency in two skills of your choice.
+Moreover, when you make an ability check using any skill in which you have proficiency, you can give yourself advantage on the check before rolling the d100. You can give yourself advantage in this way a number of times equal to your Intelligence bonus, and you regain all expended uses when you finish a long rest.
+
+
+###Leonin
+Make Toughness your highest score, followed by Strength
+Movement speed: 7 ft/s
+Darkvision. You can see in dim light within 60 feet of you as if it were bright light and in darkness as if it were dim light. You can’t discern color in darkness, only shades of gray.
+Claws. Your claws are natural weapons, which you can use to make unarmed strikes. If you hit with them, you can deal slashing damage equal to 1d6 + your Strength bonus.
+Daunting Roar. As a bonus action, you can let out an especially menacing roar. Creatures of your choice within 30 feet of you that can hear you must succeed on a Strength VS Willpower contested ability check or become frightened of you until the end of your next turn. Once you use this trait, you can't use it again until you finish a short or long rest.
+
+
+###Loxodon
+Make Toughness your highest score, followed by Intelligence
+Movement speed: 6 ft/s
+Powerful Build. You count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift.
+Loxodon Serenity. You have advantage on ability checks against being charmed or frightened.
+Trunk. You can grasp things with your trunk, and you can use it as a snorkel. It has a reach of 5 feet, and it can lift a number of pounds equal to two times your Strength score. You can use it to do the following simple tasks: lift, drop, hold, push, or pull an object or a creature; open or close a door or a container; grapple someone; or make an unarmed strike. Your DM might allow other simple tasks to be added to that list of options. It can't wield weapons or shields or do anything that requires manual precision, such as using tools or magic items or performing the somatic components of a spell.
+
+
+###Minotaur
+Make Strength your highest score, followed by Toughness 
+Movement speed: 6 ft/s
+Horns. You have horns that you can use to make unarmed strikes. When you hit with them, the strike deals 1d6 + your Strength bonus piercing damage, instead of the bludgeoning damage normal for an unarmed strike.
+Hammering Horns. Immediately after you hit a creature with a melee attack as part of the Attack action on your turn, you can use a bonus action to attempt to push that target with your horns. The target must be within 5 feet of you and no more than one size larger than you. Unless it succeeds on a contested Strength ability check, you push it up to 10 feet away from you.
+Labyrinthine Recall. You always know which direction is north, and you have advantage on any Initiative (Navigation) check you make.
+
+
+###Owlin
+Make Agility your highest score
+Movement speed: 6 ft/s
+Darkvision. You can see in dim light within 120 feet of yourself as if it were bright light and in darkness as if it were dim light. You discern colors in that darkness only as shades of gray.
+Flight. Thanks to your wings, you have a flying speed equal to your sprinting speed. You can't use this flying speed if you're wearing medium or heavy armor.
+Silent Feathers. You have proficiency in the Stealth skill.
+
+
+###Satyr
+Make Fellowship your highest score, followed by Dexterity
+Movement speed: 7 ft/s
+Magic Resistance. You have advantage on all ability checks against spells.
+Mirthful Leaps. Whenever you make a long jump or a high jump, you can roll a d8 and add the number rolled to the number of feet you cover, even when making a standing jump.
+Reveler. As an embodiment of revelry, you have proficiency in the Charm and Entertain skills.
+
+
+###Tabaxi
+Make Agility your highest score, followed by Fellowship 
+Movement speed: 6 ft/s
+Cat's Talent. You have proficiency in the Perception and Stealth skills.
+Darkvision. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You discern colors in that darkness only as shades of gray.
+Feline Agility. Your reflexes and agility allow you to move with a burst of speed. When you move on your turn in combat, you can double your speed until the end of the turn. Once you use this trait, you can’t use it again until you don’t move on one of your turns.
+
+
+###Tortle
+Make Toughness your highest score, followed by Strength
+Movement speed: 4 ft/s
+Hold Breath. You can hold your breath for up to an hour at a time.
+Natural Armor. Your shell provides you with a +25 to Toughness.
+Shell Defense. You can withdraw into your shell as an action. Until you emerge, you have double resistance to every damage type other than psychic. While in your shell, you are prone, and have disadvantage on Agility checks. Any movement requires you to exit your shell.
+
+
+###Vedalken
+Make Intelligence your highest score, followed by Willpower
+Movement speed: 6 ft/s
+Vedalken Dispassion. You have advantage on all Intelligence, Willpower, and Fellowship ability checks against magic.
+Partially Amphibious. By absorbing oxygen through your skin, you can breathe underwater for up to 1 hour. Once you've reached that limit, you can't use this trait again until you finish a long rest.
+Tireless Precision. You are proficient in one of the following skills of your choice: Intuition, Perception, Navigation, or Outdoor Survival.
+
+
+###Yuan Ti
+Make Fellowship your highest score, followed by Intelligence
+Movement speed: 6 ft/s
+Darkvision. You can see in dim light within 60 feet of you as if it were bright light and in darkness as if it were dim light. You discern colors in that darkness only as shades of gray.
+Magic Resistance. You have advantage on ability checks against spells.
+Poison Resilience. You have advantage on ability checks you make to avoid or end the poisoned condition on yourself. You also have resistance to poison damage.
+
+
+###Dryad
+Make Willpower your highest score
+Movement speed: 6 ft/s
+Photosynthesis. If you spend an hour in direct sunlight or an hour with your feet in fertile soil, you do not need to eat or drink for the next 24 hours.
+Plant Tongue. You may touch a plant and imbue it with limited sentience. For the next 10 minutes, the plant can communicate with you telepathically. You have advantage on all Fellowship checks you make to influence them.
+Bark skin. Your skin is as tough as bark. Your skin provides you with a +15 to Toughness.
+
+
+###Halfling
+Make Dexterity your highest score
+Movement Speed: 5 ft/s
+Lucky. When you roll a 90 or above on an attack roll, or ability check, you can reroll the d100. You must use the new result, even if it is still above 90.
+Brave. You have advantage on ability checks against being frightened.
+Naturally Stealthy. You can attempt to hide even when you are only obscured by a creature that is at least one size larger than you.
